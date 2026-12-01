@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <article>
+        <h1>Forms And Input</h1>
+        <h2>very useful to get input form the user </h2>
+    </article>
+    <form action="Post">
+        <div>
+
+            <label for="username">Enter your Username: </label>
+            <input type="text" id="username"  autofocus placeholder="Enter your username" name="username" >
+        </div>
+        <div>
+
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+        </div>
+        <div>
+            <input type="checkbox" id="robot" name="robot" value="yes">
+            <label for="robot">I'm not a robot </label>
+
+            <input type="checkbox" id="age" name="age" value="yes">
+            <label for="age">I'm above 18 </label>
+
+            <input type="checkbox" id="School" name="School" value="yes">
+            <label for="School">NO schooling</label>
+        </div>
+        <div>
+
+            <label for="thoughts">Enter your thoughts
+            </label><br >
+            <textarea name="thoughts" id="thoughts" rows="5" cols="30" autofocus >
+            </textarea>
+        </div>
+        <label for="phone">Slect a phone</label><br>
+        <select name="Phones" id="Phones">
+            <option value="Iphone">iphone</option>
+            <option value="Vivo">Vivo</option>
+            <option value="SamSung">Samsung</option>
+        </select>
+    </form>
+
+</body>
+
+</html>
