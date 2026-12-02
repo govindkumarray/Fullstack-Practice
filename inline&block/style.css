@@ -1,0 +1,21 @@
+p{
+    background-color: blue;
+}
+div{
+    background-color: rgb(219, 193, 29);
+}
+a{
+    background-color: rgb(255, 213, 0);
+}
+span{
+    background-color: rgb(102, 160, 204);
+}
+* {
+  box-sizing: border-box;
+}
+
+.form-row {
+  padding: 10px;
+  border: 2px solid #af1414;
+  margin-bottom: 12px;
+}
