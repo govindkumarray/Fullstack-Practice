@@ -1,0 +1,123 @@
+================================================================================
+HTML ENTITIES, CODE FORMATTING & MISCELLANEOUS TAGS (EPISODE 13 REFERENCE)
+================================================================================
+
+1. WHY USE HTML ENTITIES?
+--------------------------------------------------------------------------------
+Reserved characters like `<` and `>` are interpreted by the browser as HTML tags.
+To display them literally as text on a webpage, or to display special symbols
+not easily typed on a standard keyboard, use HTML Entity names or numbers.
+
+Syntax:
+  &entity_name;   OR   &#entity_number;
+
+
+2. ESSENTIAL HTML ENTITIES REFERENCE TABLE
+--------------------------------------------------------------------------------
+Character | Description                  | Entity Name | Entity Number
+----------+------------------------------+-------------+--------------
+  <       | Less than (opening tag)      | &lt;        | &#60;
+  >       | Greater than (closing tag)   | &gt;        | &#62;
+  &       | Ampersand                    | &amp;       | &#38;
+  "       | Double quotation mark        | &quot;      | &#34;
+  '       | Single quotation mark (apos) | &apos;      | &#39;
+  [space] | Non-breaking space           | &nbsp;      | &#160;
+  ©       | Copyright symbol             | &copy;      | &#169;
+  ®       | Registered trademark         | &reg;       | &#174;
+  ™       | Trademark symbol             | &trade;     | &#8482;
+  ₹       | Indian Rupee sign            | &#8377;     | &#8377;
+  €       | Euro sign                    | &euro;      | &#8364;
+  £       | Pound sterling               | &pound;     | &#163;
+  ¥       | Yen / Yuan sign              | &yen;       | &#165;
+  ¢       | Cent sign                    | &cent;      | &#162;
+  °       | Degree symbol                | &deg;       | &#176;
+  ±       | Plus-minus sign              | &plusmn;    | &#177;
+  ×       | Multiplication sign          | &times;     | &#215;
+  ÷       | Division sign                | &divide;    | &#247;
+  ←       | Left arrow                   | &larr;      | &#8592;
+  →       | Right arrow                  | &rarr;      | &#8594;
+  ↑       | Up arrow                     | &uarr;      | &#8593;
+  ↓       | Down arrow                   | &darr;      | &#8595;
+  ♥       | Heart suit                   | &hearts;    | &#9829;
+
+
+3. WHITESPACE & NON-BREAKING SPACE (&nbsp;)
+--------------------------------------------------------------------------------
+By default, HTML collapses multiple spaces, tabs, and line breaks into a
+single space.
+- Use &nbsp; to force extra spaces between words.
+- Use &nbsp; between two words (e.g., 100&nbsp;km) so the browser never breaks
+  them across two separate lines.
+
+
+4. CODE FORMATTING TAGS
+--------------------------------------------------------------------------------
+Tag         | Purpose
+------------+-------------------------------------------------------------------
+<code>      | Defines a piece of inline computer code (renders in monospace).
+<pre>       | Preformatted text: preserves all exact spaces, tabs, and line
+            | breaks written inside the HTML source code.
+<kbd>       | Defines keyboard input (e.g., <kbd>Ctrl</kbd> + <kbd>C</kbd>).
+<samp>      | Defines sample output from a computer program.
+<var>       | Defines a mathematical or programming variable.
+<blockquote cite="URL"> | Defines a long section quoted from another source.
+<q>         | Defines a short inline quotation (adds quotation marks).
+
+
+5. COMPLETE COPY-PASTE HTML EXAMPLE
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Entities & Code Formatting</title>
+</head>
+<body>
+
+    <h1>HTML Entities &amp; Code Formatting Demo</h1>
+
+    <!-- Displaying HTML tags literally using &lt; and &gt; -->
+    <p>To create a paragraph in HTML, use the &lt;p&gt;This is a paragraph&lt;/p&gt; tag.</p>
+
+    <!-- Non-breaking spaces -->
+    <p>Forced extra spaces:&nbsp;&nbsp;&nbsp;&nbsp;Right here!</p>
+
+    <!-- Inline code & keyboard shortcuts -->
+    <p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save your <code>index.html</code> file.</p>
+
+    <!-- Multi-line code block combining <pre> and <code> -->
+    <h2>Multi-line HTML Boilerplate Example:</h2>
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <!-- Quotations -->
+    <blockquote cite="https://developer.mozilla.org/">
+        HTML (HyperText Markup Language) is the most basic building block of the Web.
+    </blockquote>
+
+    <!-- Footer with copyright & currency entities -->
+    <footer>
+        <p>Copyright &copy; 2026 | Course Price: &#8377;0 (Free)</p>
+    </footer>
+
+</body>
+</html>
+
+
+6. OBSOLETE / DEPRECATED HTML TAGS (DO NOT USE — USE CSS INSTEAD)
+--------------------------------------------------------------------------------
+- <center>   -> Use CSS: text-align: center;
+- <font>     -> Use CSS: font-family, font-size, color;
+- <u>        -> Use CSS: text-decoration: underline;
+- <big>      -> Use CSS: font-size;
+- <strike>   -> Use CSS: text-decoration: line-through;
+- <marquee>  -> Obsolete scrolling text (use CSS animations instead)
+================================================================================
