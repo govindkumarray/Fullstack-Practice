@@ -6,7 +6,7 @@
 
 body {
     background-color: #f4f6f8;
-    font-family: Arial, sans-serif;
+    font-family:"Poppins",sans-serif;
 }
 
 .card {
@@ -32,15 +32,21 @@ body {
     font-size: 22px;
     color: #111827;
     margin-bottom: 6px;
+line-height: 5px;
+font-weight: bold;
+
 }
 
-.bio {
+.bio p {
     font-size: 14px;
-    color: #6b7280;
+    /* color: #6b7280; */
     margin-bottom: 18px;
+    text-transform: uppercase;
+    line-height: 30px;
+    text-decoration:underline #2563eb;
 }
 
-.links a {
+.link a {
     display: inline-block;
     text-decoration: none;
     color: #2563eb;
@@ -48,11 +54,14 @@ body {
     font-weight: bold;
     padding: 6px 10px;
     margin: 0 4px;
-    border: 1px solid #2563eb;
+    border: 1px solid #1659ea;
     border-radius: 6px;
+    text-transform: uppercase;
+    /* line-height: 20px; */
+    /* line-height: 30px; */
 }
 
-.links a:hover {
+.link a:hover {
     background-color: #2563eb;
     color: #ffffff;
 }
