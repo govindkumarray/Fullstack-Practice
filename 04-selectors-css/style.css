@@ -1,0 +1,38 @@
+h1{
+    color: brown;
+    background-color: aqua;
+}
+div >p{
+    /* uses for direct descendent */
+    color: blue;
+}
+div p {
+    /* uses for descendent  */
+    color: blueviolet;
+    background-color: black;
+}
+#Yellow{
+    color: rgb(232, 116, 14);
+    background-color: rgb(108, 22, 155);
+}
+.hello {
+    color: black;
+}
+.Money{
+    color: rgb(137, 19, 164);
+}
+  *{
+    margin: 0%;
+    padding: 0%;
+  }
+
+
+a:hover{
+    background-color: rgb(232, 10, 125);
+}
+a:visited{
+    color: brown;
+}
+a:active{
+    color: brown;
+}
