@@ -1,0 +1,13 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+div p:first-child{
+    background-color: yellow;
+    color: red;
+}
+div p{
+color: white;
+background-color:blue;
+}
