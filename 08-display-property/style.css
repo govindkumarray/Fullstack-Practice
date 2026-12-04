@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 2rem;
+    font-family: sans-serif;
+}
+
+.box {
+    background-color: #38bdf8;
+    border: 2px solid #0284c7;
+    width: 220px;
+    height: 70px;
+    padding: 20px;
+    margin: 15px;
+}
+
+.inline-box {
+    display: inline-block;
+    /* width: 100vw; */
+    background-color: #fde047;
+}
+
+.inline-block-box {
+    display: inline-block;
+    background-color: #86efac;
+}
+
+.block-box {
+    display: inline-block;
+    background-color: #fca5a5;
+}
+
+.ghost-box {
+    visibility: hidden;
+}
+
+.removed-box {
+    display: none;
+}
