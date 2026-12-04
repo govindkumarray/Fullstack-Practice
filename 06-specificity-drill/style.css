@@ -1,0 +1,36 @@
+
+
+#main-box p.text {
+/* specificity-100+1+10  =111*/
+    color: blue;
+}
+
+.container .text.highlight {
+    /* 10+10+10  = 30*/
+    color: green;
+}
+
+#special {
+    /* 100  */
+    color: orange;
+}
+
+div#main-box p#special.text {
+    /*1+100+1+100+10 = 212  */
+    color: red;
+}
+
+.highlight {
+    /* 10 = 10 */
+    color: teal;
+}
+
+.text {
+    /* 10=10 */
+    color: brown;
+}
+
+p {
+   /* !important is the boss nothing above him  */
+    /* color: gray !important; */
+}
