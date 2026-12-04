@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+
+}
+.nav-list  li {
+    list-style: none;
+    list-style-position: inside;
+    display: inline-block;
+    border: 3px solid blue;
+    margin: 10px;
+    padding: 5px ;
+    /* cursor: pointer;
+    background-color: #dbeafe;
+     cursor: pointer; */
+    
+}
+.task-list   li {
+    border: 1px solid #cbd5e1;
+     background-color: #f8fafc;
+     padding: 8px 12px;
+     list-style-position: inside;
+     margin-bottom: 8px;
+     list-style-type:georgian;
+
+}
+.nav-list li:hover{
+     cursor: pointer;
+    background-color: #dbeafe;
+     cursor: pointer;
+}
