@@ -1,0 +1,95 @@
+================================================================================
+CSS SIZING UNITS — COMPREHENSIVE REFERENCE GUIDE (EPISODE 22)
+================================================================================
+
+1. CORE DISTINCTION: ABSOLUTE VS. RELATIVE UNITS
+--------------------------------------------------------------------------------
+- Absolute Units (px):
+  * Fixed pixel size regardless of parent or root settings.
+  * Best used for: Hairline borders (1px solid #ccc), subtle box-shadows, and
+    strict max-width caps (e.g., max-width: 600px).
+  * Avoid using px for global font sizes, as it overrides user browser zoom/font
+    accessibility preferences.
+
+- Relative Units (rem, em, %, vw, vh, vmin, vmax):
+  * Scale dynamically based on another reference value (root font size, parent
+    font size, element's own font size, parent dimensions, or viewport size).
+
+
+2. REM (ROOT EM)
+--------------------------------------------------------------------------------
+- Reference Point: Always the font-size of the root <html> element (default is
+  16px in almost all browsers).
+- Works On: font-size, margin, padding, width, height, gap, border-radius, etc.
+- Formula:
+    Computed Pixels = (rem value) x (html font-size)
+
+- Example:
+    html { font-size: 16px; }
+    .card { font-size: 24px; }
+    .card h2 {
+      font-size: 2rem;      /* 2 x 16px = 32px (ignores .card's 24px) */
+      margin-bottom: 1rem;  /* 1 x 16px = 16px */
+    }
+- Best Used For: Global typography, section margins, and consistent layout gaps.
+
+
+3. EM (ELEMENT EM) — WATCH OUT FOR THE TWO RULES
+--------------------------------------------------------------------------------
+em behaves differently depending on whether it is used on font-size OR on any
+other length property (padding, margin, width, border-width, border-radius):
+
+  RULE A — When used on font-size:
+  * Reference Point: The computed font-size of the PARENT element.
+  * Warning (Compounding): Nested elements using em multiply on top of each
+    other!
+      .card { font-size: 20px; }
+      .nested { font-size: 1.5em; }      /* 1.5 x 20px = 30px */
+      .nested p { font-size: 1.5em; }    /* 1.5 x 30px = 45px */
+
+  RULE B — When used on padding, margin, width, height, or border:
+  * Reference Point: The computed font-size of the ELEMENT ITSELF (not parent).
+  * Example:
+      .btn {
+        font-size: 18px;
+        padding: 0.5em 1.5em; /* Top/Bottom = 9px, Left/Right = 27px */
+        border-radius: 0.25em; /* 0.25 x 18px = 4.5px */
+      }
+      /* If you later change .btn font-size to 24px, its padding & radius
+         automatically scale up proportionally without touching padding rules. */
+
+
+4. PERCENTAGE (%)
+--------------------------------------------------------------------------------
+- Reference Point: The same property of the PARENT element.
+  * width: 50%  --> 50% of the parent's content width.
+  * height: 50% --> 50% of the parent's height.
+- Common Beginner Trap:
+  * Setting height: 50% on a child fails (collapses to auto) unless the parent
+    has an explicit height (e.g., height: 400px or height: 100vh).
+
+
+5. VIEWPORT UNITS (vw, vh, vmin, vmax)
+--------------------------------------------------------------------------------
+- Reference Point: The visible browser window (viewport) dimensions.
+  * 1vw   = 1% of the viewport's width  (100vw = full screen width)
+  * 1vh   = 1% of the viewport's height (100vh = full screen height)
+  * 1vmin = 1% of whichever viewport side is SMALLER (useful on mobile rotation)
+  * 1vmax = 1% of whichever viewport side is LARGER
+
+- Common Beginner Trap (Horizontal Scrollbar):
+  * On Windows/Linux, 100vw includes the vertical scrollbar width (~15px), which
+    can cause an unwanted horizontal scrollbar. Prefer width: 100% for block
+    containers and min-height: 100vh (instead of fixed height: 100vh) for full-
+    screen hero sections so content doesn't overflow when zoomed in.
+
+
+6. QUICK CHEAT SHEET: WHICH UNIT SHOULD I PICK?
+--------------------------------------------------------------------------------
+- Global font sizes (body, headings)   --> rem
+- Component padding / button scaling   --> em
+- Page & section vertical spacing      --> rem
+- Full-screen hero height              --> min-height: 100vh
+- Responsive container widths          --> % or vw paired with max-width in px
+- Thin borders & crisp outlines        --> px
+================================================================================

@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+.hero {
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #1e293b;
+    padding: 2rem;
+}
+
+.card {
+    width: 80vw;
+    max-width: 600px;
+    font-size: 20px;
+    background-color: #ffffff;
+    padding: 1.5em;
+    border-radius: 12px;
+}
+
+.title-rem {
+    font-size: 2rem;
+}
+
+.text-em {
+    font-size: 1.5em;
+}
+
+.nested-box {
+    font-size: 1.5em;
+    margin-top: 1em;
+    background: #94abc2;
+}
+
+.bar-percent {
+    width: 50%;
+    background: #38bdf8;
+    margin-top: 1rem;
+    padding: 0.5rem;
+}
