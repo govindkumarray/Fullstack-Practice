@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.scroll-box{
+    width: 70vw;
+    height: 30vw;
+    border: 4px solid rebeccapurple;
+    overflow: hidden scroll;
+    /* overflow: auto; */
+    /* white-space: nowrap; */
+
+    text-overflow:ellipsis;
+}
+.truncate-badge{
+    height: 5vw ;
+    width: 70vw;
+    border: 4px solid wheat;
+    margin: 50px;
+    padding: 2px;
+    white-space: nowrap;
+    overflow: hidden ;
+    text-overflow: ellipsis;
+}
