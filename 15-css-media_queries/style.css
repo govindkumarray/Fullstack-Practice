@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+    background-color: red;
+}
+.card   {
+    background-color: rgb(5, 122, 157);
+    width: 230px;
+    height: 244px;
+    background-color: 2px   solid   rgb(49, 5, 110);
+    border-radius: 12px;
+    margin: 120px;
+}
+h2  {
+    color: rgb(5, 113, 30);
+    border: 2px solid;
+    padding: 0 10px 3px;
+    /* margin: 20px; */
+    text-align: center;
+    background-color: rgb(204, 204, 239);
+    /* margin-bottom: 20px; */
+    border-radius: 12px;
+
+}
+.hello  {
+    color: aqua }
+
+@media  only screen and (max-width: 600px) {
+body{
+    background-color: rgb(17, 3, 74);
+}
+.card   {
+    background-color: rgb(27, 238, 15);
+    width: 230px;
+    height: 244px;
+    background-color: 2px   solid   rgb(245, 14, 48);
+    border-radius: 12px;
+    margin: 120px;
+}
+
+
+    }
