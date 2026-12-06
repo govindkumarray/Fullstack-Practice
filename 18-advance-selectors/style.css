@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color: rgb(3, 3, 113);
+}
+h2{
+    color: blanchedalmond;
+    margin: 30px;
+}
+ul::before{
+     content: "Hello how are you?" ;
+     color: beige;
+     border: 3px solid ;
+    
+     margin-bottom: 30px;
+     border-radius: 10px;
+}
+ul{
+    color: aqua;
+    padding: 40px;
+    border: 4px solid;
+    background-color: rgb(11, 241, 3);
+
+    margin-bottom: 20px;
+}
+ul::after{
+    content: "Welcome to the channel.";
+    color: rgb(109, 11, 201);
+}
+
+button{
+    background: rgb(7, 7, 211);
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: rgb(240, 17, 17);
+}
+ul :nth-child(3)
+{
+    color: brown;
+}
+ul li::first-letter{
+    color: coral;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+[data-status="done"]{
+    background-color: brown;
+}
+[data-status="new"]{
+    color:aliceblue;
+}
+
