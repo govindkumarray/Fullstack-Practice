@@ -7,7 +7,7 @@
 :root{
     --Pricolor: #0f172a ;
     --Secolor : #38bdf8;
-    --bg:#f8fafc ;
+    --bg:#fc073c ;
     --text:purple   ;
 }
 
@@ -23,6 +23,9 @@ body{
     border-radius: 12px ;
     border: 2px solid var(--Pricolor);
     margin: 120px;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
 }
 h2  {
     color:var(--text);
@@ -30,9 +33,13 @@ h2  {
     padding: 0 10px 3px;
     /* margin: 20px; */
     text-align: center;
-    background-color:var(--Pricolor);
+    background-color:var(--bg);
     /* margin-bottom: 20px; */
     border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+
 
 }
 .hello  {
@@ -42,6 +49,8 @@ h2  {
 nav ul {
 
 display: flex;
+justify-content: start;
+gap: 2px;
 list-style-type: none;
 
 
@@ -49,13 +58,13 @@ list-style-type: none;
 
 nav ul li{
     padding:6px ;
-    margin: 12px;
+    margin: 5px; 
     color: var(--text);
     border: 2px solid var(--Secolor);
     border-radius: 4px;
-}
-nav ul li:hover{
+    }
+    nav ul li:hover{
     cursor:pointer;
     background-color: var(--Pricolor);
-}
+    }
     
