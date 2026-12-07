@@ -23,6 +23,9 @@ nav {
     margin: 30px;
     margin-left: 40px;
     position: relative;
+    display: flex;
+    justify-content:space-evenly;
+   
 }
 .box2,
 .box3 {
