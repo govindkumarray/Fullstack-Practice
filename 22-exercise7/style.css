@@ -25,10 +25,11 @@ nav {
     /* padding: 5px; */
     margin: 40px;
     margin-right: 40px;
-background-color:white;}
+    background-color: white;
+}
 
 nav ul {
-    /* max-width: 100vw; */
+    max-width: auto;
     display: flex;
     gap: 24px;
     /* align-items: center; */
@@ -52,20 +53,23 @@ ul li {
 
 .Download {
     background-color: rgb(234, 234, 2);
-    border-color: black;
+    border-color: rgb(11, 8, 227);
     padding: 12px;
     border-radius: 12px;
     border: none;
+    color: #060678;
 }
 
 .english {
     /* background-color: rgb(2, 23, 80);
     border-color: black;
     color: blanchedalmond; */
+    
+    color: #060678;
     padding: 5px;
     border: none;
 
-    background-color: #f7f7f7;
+    background-color: white;
 }
 
 .search {
@@ -73,7 +77,8 @@ ul li {
     border-color: black; */
     padding: 5px;
     border: none;
-    background-color: #f7f7f7;
+    color: #060678;
+    background-color: white    ;
 
 }
 
@@ -100,28 +105,30 @@ button:hover {
     margin-top: 150px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 .heading p {
     font-size: 20px;
     font-weight: 400;
     color: #333333;
     line-height: 1.5;
 }
-.heading p{
+
+.heading p {
     display: grid;
-    grid-template-areas: 
-    "windows"
-    "macos"
-    "linux";
+    grid-template-areas:
+        "windows"
+        "macos"
+        "linux";
     grid: 1fr 1fr 1fr;
     justify-content: center;
     font-weight: bold;
 }
 
-.container{
+.container {
     display: grid;
-    grid-template-areas:   "windows macos linux";
+    grid-template-areas: "windows macos linux";
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 250px ;
+    grid-template-rows: 250px;
     justify-content: center;
     gap: 20px;
     /* border: 2px solid; */
@@ -129,7 +136,7 @@ button:hover {
     margin: 60px;
 }
 
-.windows    {
+.windows {
     grid-area: windows;
     /* border: 2px solid; */
     border-radius: 12px;
@@ -139,16 +146,19 @@ button:hover {
     justify-content: center;
     gap: 10px;
     padding: 16px;
-    background-color:var(--bg);
+    background-color: var(--bg);
 
 }
-.end p{
+
+.end p {
     font-size: x-small;
 }
-:root{
+
+:root {
     --bg: rgb(236, 230, 230);
-    
+
 }
+
 .macos {
     grid-area: macos;
     /* border: 2px solid; */
@@ -160,9 +170,10 @@ button:hover {
     text-align: center;
     gap: 10px;
     padding: 16px;
-    background-color:var(--bg);
+    background-color: var(--bg);
 }
-.linux      {
+
+.linux {
     grid-area: linux;
     /* border: 2px solid; */
     border-radius: 12px;
@@ -170,13 +181,15 @@ button:hover {
     justify-content: center;
     flex-direction: column;
     align-items: center;
-    background-color:var(--bg);
+    background-color: var(--bg);
 
 }
-.h3{
-    display:inline;
+
+.h3 {
+    display: inline;
 }
-.download{
+
+.download {
     background-color: #ffd741;
     color: black;
     border: none;
@@ -186,10 +199,47 @@ button:hover {
     margin-top: 8%;
     text-decoration: none;
 }
-.download:hover{
+
+.download:hover {
     background-color: rgb(190, 237, 95);
-    cursor:grab;
+    cursor: grab;
 }
-.end p{
+
+.end p {
     text-align: center;
+}
+@media screen and (max-width: 900px) {
+    nav {
+        width: auto;
+        min-width: 0;
+        margin: 15px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .heading {
+        padding: 0 16px;
+        text-align: center;
+    }
+
+    .heading h1 {
+        margin-top: 40px;
+    }
+
+    .container {
+        grid-template-areas:
+            "windows"
+            "macos"
+            "linux";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        margin: 20px;
+    }
+
 }
