@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-wrapper {}
+
+.spotlight-card {
+    background-color: rgb(240, 239, 239);
+    width: 340px;
+    height: 368px;
+    border: 2px solid rgb(240, 239, 239);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    flex-flow: column;
+    margin: 10vw auto;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.player-photo {
+    display: block;
+    width: calc(100% - 24px);
+    /* 12px left + 12px right */
+    margin: 12px auto;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.spotlight-card:hover .player-photo {
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+    filter: grayscale(0%) brightness(105%) contrast(120%);
+    transform: scale(110%);
+}
+
+.live-badge {
+    background-color: rgb(197, 205, 205);
+    border-radius: 20px;
+    padding: 8px;
+    font-weight: 600;
+    position: absolute;
+    background-color: #ef4444;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 6px 12px;
+    border-radius: 999px;
+    right: 5%;
+    top: 4%;
+    animation: bounce 1s ease-in 1s infinite alternate;
+
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-5px);
+    }
+
+}
+
+.player-info a {
+    text-decoration: none;
+    color: rgb(3, 3, 79);
+
+
+}
+
+.player-info {
+    color: rgb(2, 18, 85);
+}
+
+.player-info a h2:hover {
+    color: blue;
+}
+
+.player-meta a svg:hover {
+    background-color: black;
+}
+
+.live-badge:hover {
+    color: black;
+}
