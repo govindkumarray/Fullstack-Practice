@@ -1,0 +1,454 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+/* @import url('https://fonts.googleapis.com/css2?family=Martel+Sans&display=swap'); */
+body {
+    background-color: black;
+}
+
+.backimg {
+    min-width: 100%;
+    height: 90vh;
+    overflow: hidden;
+    position: absolute;
+    opacity: 0.34;
+    object-fit: cover;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+nav {
+    color: aliceblue;
+    max-width: 80vw;
+    min-height: 71px;
+    background: none;
+    /* background-color: rgb(0, 0, 0); */
+    position: relative;
+    width: calc(100%+16px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding-top: 21px; */
+    margin: auto;
+}
+
+.Logo {
+    width: 118px;
+
+}
+
+.English {
+    background: none;
+    font-size: larger;
+
+
+}
+
+.sign {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: larger;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 236px;
+
+}
+
+.sign:hover {
+    background-color: rgb(149, 0, 0);
+}
+
+.space {
+    min-height: 10rem;
+    background-color: aquamarine;
+}
+
+
+.hero {
+    background-color: none;
+    min-width: 100%;
+   min-height: 40vh;
+    background-color: none;
+    color: white;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
+    width: 80vw;
+    margin: auto;
+    margin-top: 225px;
+}
+
+.bold {
+    font-weight: 700;
+    /* width: 40%; */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    font-size: 70px;
+    display: flex;
+    gap: 50px;
+}
+
+.hero span:nth-child(1) {
+    font-size: 3rem;
+    font-weight: 700;
+    /* line-height: 125%; */
+}
+
+.hero span:nth-child(2) {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero span:nth-child(4) {
+    font-size: 2rem;
+    line-height: 200%;
+}
+
+.hero span:nth-child(3) {
+    font-size: 1.5rem;
+    line-height: 200%;
+    /* gap */
+}
+
+.email {
+position: relative;
+    width: 45vw;
+    color: white;
+    border: 2px solid #373737;
+    border-color: #373737;
+    border-radius: 6px;
+    background-color: #0F0F0F;
+    padding: 22px;
+    font-size: 24px;
+}
+
+button {
+    background-color: red;
+    width: 60%;
+    border: none;
+    border-radius: 4px;
+    padding: 4px;
+    font-size: 15px;
+
+
+}
+
+.English:hover {
+    background-color: black;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+input:hover {
+    background-color: rgb(0, 0, 23);
+
+}
+
+.button2 {
+   width: 20vw;
+    position: relative;
+    padding: 16px;
+    border: 2px solid #C11119;
+    background-color: #C11119;
+    font-size: 24px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: #ffff;
+}
+
+.button2:hover {
+    background-color: darkred;
+    cursor: pointer;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-weight: 800;
+    max-width: 80vw;
+    height: 48px;
+}
+
+.container {
+    margin-top: 350px;
+    width: 70%;
+    display: flex;
+    /* align-self: center; */
+    margin-left: auto;
+    margin-right: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    border-radius: 12px;
+    scrollbar-width: none; /* Firefox & modern Chrome */
+    -ms-overflow-style: none; /* Edge/IE */
+    padding: 12px 0; /* Vertical room so hover scale(1.06) doesn't clip */
+}
+
+.container::-webkit-scrollbar {
+    display: none; /* Safari & older WebKit */
+}
+
+.box2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 28px;
+    width: max-content;
+    padding: 12px 24px 12px 28px; /* Left padding >= 18px prevents clipping #1 */
+}
+.box2 .one:hover{
+
+    transform: scale(1.05);
+}
+.box2 .two:hover{
+
+    transform: scale(1.05);
+}
+.box2 .three:hover{
+
+    transform: scale(1.05);
+}
+.box2 .four:hover{
+
+    transform: scale(1.05);
+}
+.box2 .five:hover{
+
+    transform: scale(1.05);
+}
+.box2 .six:hover{
+
+    transform: scale(1.05);
+}
+.box2 .seven:hover{
+
+    transform: scale(1.05);
+}
+.box2 .eight:hover{
+
+    transform: scale(1.05);
+}
+.box2 .nine:hover{
+
+    transform: scale(1.05);
+}
+
+.box2 .ten:hover{
+
+    transform: scale(1.05);
+}
+.more{
+    padding-top: 35px;
+    display: flex;
+    width: 65vw;
+    margin: auto;
+}
+h3{
+    background-color: none;
+    color: white;
+    font-size: 40px;
+    font-weight: 900;
+}
+.items{
+        background-color: none  ;
+    width: 65vw;
+    min-height: 320px;
+    margin: auto;
+    display: flex;
+    gap: 45px   ;
+    border-radius: 20px;
+    box-sizing: border-box;
+    overflow: auto;
+}
+.item1{
+    background-color:#1B1F40;
+    position: relative;
+    width: 258px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-radius: 20px;
+    padding: 20px;
+}
+.item1 :nth-child(1){
+    font-size: 24px;
+}
+
+.tv{
+    width: 50px;
+    position: absolute;
+    right:0.75rem;
+    bottom:0.75rem;
+    color: aliceblue;
+
+}
+.item2{
+    background-color:#1B1F40;
+    position: relative;
+    width: 258px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-radius: 20px;
+    padding: 20px;
+}
+.item2 :nth-child(1){
+    font-size: 24px;
+}
+.icon2 {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    bottom: 0.75rem;
+    right: 0.75rem;
+    /* right: 258px; */
+    /* right: auto; */
+}
+.item3{
+    background-color:#1B1F40;
+    width: 258px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+     border-radius: 20px;
+    padding: 20px;
+}
+.item3 :nth-child(1){
+    font-size: 24px;
+}
+.item4{
+    background-color:#1B1F40;
+    width: 258px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; border-radius: 20px;
+    padding: 20px;
+}
+.item4 :nth-child(1){
+    font-size: 24px;
+}
+article{
+    display: flex;
+    flex-direction: column;
+    width: 65vw;
+    margin: auto;
+    padding-top: 50px;
+    padding-bottom: 20px; ;
+}
+article span{
+font-size: 24px;
+color: white;
+}
+article .questions{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 24px;
+    /* color: white; */
+    background-color: #000000;
+    padding-top: 20px;
+    min-width: 58vw;
+
+}
+article .questions button{
+    background-color: #2D2D2D;
+    color: white;
+    display: flex;
+    gap: 40px;
+    justify-content: start;
+    align-items: center;
+    width: 65vw;
+    height: 80px;
+    padding-left: 20px;
+    font-size: 24px;
+    text-align: center;
+}
+article .questions button:hover{
+    background-color:#3c3b3b ;
+}
+.input2 span{
+    color: white;
+    display: flex;
+    font-size: 24px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.input3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px   ;
+    margin-top: 20px;
+}
+.input3 input{
+    width: 620px;
+    border: 2px solid #373737;
+    border-color: #373737;
+    border-radius: 6px;
+    background-color: #0F0F0F;
+    padding: 22px;
+    font-size: 24px;
+}
+.input3 button{
+    width: 240px;
+    padding: 16px;
+    border: 2px solid #C11119;
+    background-color: #C11119;
+    font-size: 24px;
+    color: #ffff;
+}
+.credential {
+    color: rgba(255, 255, 255, 0.7);
+    width: 65vw;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column; /* Keeps "Questions? Call..." at the top */
+    gap: 25px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row; /* Puts the <ul> columns side-by-side */
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+}
+
+.footer-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column; /* Stacks the 4 <li> items vertically inside each column */
+    gap: 14px;
+    flex: 1;
+}
+
+.footer-links ul li {
+    text-decoration: underline;
+    font-size: 14px;
+    cursor: pointer;
+}

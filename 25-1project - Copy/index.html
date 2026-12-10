@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix India – Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="hero-section">
+        <img src="assests/bac-img.png" class="backimg" alt="" aria-hidden="true">
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <nav class="navbar">
+            <a href="#" class="logo-link" aria-label="Netflix Home">
+                <svg class="logo" viewBox="0 0 111 30" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NETFLIX">
+                    <path d="M105.062 14.28L111 30c-1.75-.25-3.499-.563-5.28-.845l-3.345-8.686-3.437 7.969c-1.687-.282-3.344-.376-5.031-.595l6.031-13.75L94.468 0h5.063l3.062 7.874L105.875 0h5.124l-5.937 14.28zM90.47 0h-4.594v27.25c1.5.094 3.062.156 4.594.343V0zm-8.563 26.937c-4.187-.281-8.375-.53-12.656-.625V0h4.687v21.875c2.688.062 5.375.28 7.969.405v4.657zM64.25 10.657v4.687h-6.406V26H53.22V0h13.125v4.687h-8.5v5.97h6.406zm-18.906-5.97V26.25c-1.563 0-3.156 0-4.688.062V4.687h-4.844V0h14.406v4.687h-4.874zM30.75 15.593c-2.062 0-4.5 0-6.25.095v6.968c2.75-.188 5.5-.406 8.281-.5v4.5l-12.968 1.032V0H32.78v4.687H24.5V11c1.813 0 4.594-.094 6.25-.094v4.688zM4.78 12.968v16.375C3.094 29.531 1.593 29.75 0 30V0h4.469l6.093 17.032V0h4.688v28.062c-1.656.282-3.344.376-5.125.625L4.78 12.968z" fill="#E50914"/>
+                </svg>
+            </a>
+
+            <div class="nav-actions">
+                <div class="lang-select-wrap">
+                    <svg class="lang-icon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.7668 5.33333L10.5038 5.99715L9.33974 8.9355L8.76866 10.377L7.33333 14H9.10751L9.83505 12.0326H13.4217L14.162 14H16L12.5665 5.33333H10.8278H10.7668ZM10.6186 9.93479L10.3839 10.5632H11.1036H12.8856L11.6348 7.2136L10.6186 9.93479ZM9.52722 4.84224C9.55393 4.77481 9.58574 4.71045 9.62211 4.64954H6.41909V2H4.926V4.64954H0.540802V5.99715H4.31466C3.35062 7.79015 1.75173 9.51463 0 10.4283C0.329184 10.7138 0.811203 11.2391 1.04633 11.5931C2.55118 10.6795 3.90318 9.22912 4.926 7.57316V12.6667H6.41909V7.51606C6.81951 8.15256 7.26748 8.76169 7.7521 9.32292L8.31996 7.88955C7.80191 7.29052 7.34631 6.64699 6.9834 5.99715H9.06968L9.52722 4.84224Z"/>
+                    </svg>
+                    <select class="lang-select" aria-label="Select Language">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+                </div>
+                <button type="button" class="sign-btn" id="openSignInBtn">Sign In</button>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <h1>Unlimited movies, shows, and more</h1>
+            <p class="hero-subtitle">Starts at ₹149. Cancel at any time.</p>
+            <p class="hero-prompt">Ready to watch? Enter your email to create or restart your membership.</p>
+
+            <form class="email-form" novalidate>
+                <div class="input-group">
+                    <input type="email" class="email" placeholder="Email address" aria-label="Email address" required>
+                </div>
+                <button type="submit" class="cta-btn">
+                    Get Started
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                        <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+            <p class="form-feedback" aria-live="polite"></p>
+        </div>
+
+        <div class="curve-container" aria-hidden="true">
+            <div class="curve-arch"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="trending-section" aria-labelledby="trending-heading">
+            <h2 id="trending-heading" class="section-title">Trending Now</h2>
+
+            <div class="carousel-wrapper">
+                <button type="button" class="scroll-btn scroll-left" id="scrollLeftBtn" aria-label="Scroll left">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
+                        <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+
+                <div class="container" id="trendingContainer" tabindex="0" role="region" aria-label="Trending titles carousel">
+                    <div class="box2">
+                        <article class="poster-card" data-title="Scene">
+                            <span class="rank-number" aria-hidden="true">1</span>
+                            <img src="assests/img1.jpg" class="poster-img" alt="Scene">
+                        </article>
+                        <article class="poster-card" data-title="Drishyam: The Conclusion">
+                            <span class="rank-number" aria-hidden="true">2</span>
+                            <img src="assests/img2.jpg" class="poster-img" alt="Drishyam: The Conclusion">
+                        </article>
+                        <article class="poster-card" data-title="Scene">
+                            <span class="rank-number" aria-hidden="true">3</span>
+                            <img src="assests/img1.jpg" class="poster-img" alt="Scene">
+                        </article>
+                        <article class="poster-card" data-title="Drishyam: The Conclusion">
+                            <span class="rank-number" aria-hidden="true">4</span>
+                            <img src="assests/img2.jpg" class="poster-img" alt="Drishyam: The Conclusion">
+                        </article>
+                        <article class="poster-card" data-title="Scene">
+                            <span class="rank-number" aria-hidden="true">5</span>
+                            <img src="assests/img1.jpg" class="poster-img" alt="Scene">
+                        </article>
+                        <article class="poster-card" data-title="Drishyam: The Conclusion">
+                            <span class="rank-number" aria-hidden="true">6</span>
+                            <img src="assests/img2.jpg" class="poster-img" alt="Drishyam: The Conclusion">
+                        </article>
+                        <article class="poster-card" data-title="Scene">
+                            <span class="rank-number" aria-hidden="true">7</span>
+                            <img src="assests/img1.jpg" class="poster-img" alt="Scene">
+                        </article>
+                        <article class="poster-card" data-title="Drishyam: The Conclusion">
+                            <span class="rank-number" aria-hidden="true">8</span>
+                            <img src="assests/img2.jpg" class="poster-img" alt="Drishyam: The Conclusion">
+                        </article>
+                        <article class="poster-card" data-title="Scene">
+                            <span class="rank-number" aria-hidden="true">9</span>
+                            <img src="assests/img1.jpg" class="poster-img" alt="Scene">
+                        </article>
+                        <article class="poster-card" data-title="Drishyam: The Conclusion">
+                            <span class="rank-number" aria-hidden="true">10</span>
+                            <img src="assests/img2.jpg" class="poster-img" alt="Drishyam: The Conclusion">
+                        </article>
+                        <article class="poster-card" data-title="Scene">
+                            <span class="rank-number" aria-hidden="true">11</span>
+                            <img src="assests/img1.jpg" class="poster-img" alt="Scene">
+                        </article>
+                        <article class="poster-card" data-title="Drishyam: The Conclusion">
+                            <span class="rank-number" aria-hidden="true">12</span>
+                            <img src="assests/img2.jpg" class="poster-img" alt="Drishyam: The Conclusion">
+                        </article>
+                    </div>
+                </div>
+
+                <button type="button" class="scroll-btn scroll-right" id="scrollRightBtn" aria-label="Scroll right">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
+                        <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="reasons-section" aria-labelledby="reasons-heading">
+            <h2 id="reasons-heading" class="section-title">More reasons to join</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <h3>Enjoy on your TV</h3>
+                    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                    <div class="reason-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                            <rect x="4" y="8" width="40" height="26" rx="3" stroke="#E50914" stroke-width="2.5" fill="rgba(229,9,20,0.12)"/>
+                            <path d="M16 40H32M24 34V40" stroke="#B87BFF" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="reason-card">
+                    <h3>Download your shows to watch offline</h3>
+                    <p>Save your favourites easily and always have something to watch.</p>
+                    <div class="reason-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                            <circle cx="24" cy="24" r="18" stroke="#E50914" stroke-width="2.5" fill="rgba(229,9,20,0.12)"/>
+                            <path d="M24 15V31M24 31L18 25M24 31L30 25" stroke="#B87BFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="reason-card">
+                    <h3>Watch everywhere</h3>
+                    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                    <div class="reason-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                            <path d="M10 34L22 14L38 24L26 38L10 34Z" stroke="#E50914" stroke-width="2.5" fill="rgba(229,9,20,0.12)" stroke-linejoin="round"/>
+                            <circle cx="34" cy="14" r="4" fill="#B87BFF"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="reason-card">
+                    <h3>Create profiles for kids</h3>
+                    <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+                    <div class="reason-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" width="48" height="48" fill="none">
+                            <rect x="8" y="10" width="22" height="22" rx="5" fill="rgba(229,9,20,0.2)" stroke="#E50914" stroke-width="2.5"/>
+                            <rect x="18" y="18" width="22" height="22" rx="5" fill="rgba(184,123,255,0.2)" stroke="#B87BFF" stroke-width="2.5"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>What is Netflix?</span>
+                        <span class="faq-plus" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.</p>
+                        <p>You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>How much does Netflix cost?</span>
+                        <span class="faq-plus" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>Where can I watch?</span>
+                        <span class="faq-plus" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">
+                        <span>How do I cancel?</span>
+                        <span class="faq-plus" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-cta">
+                <p class="hero-prompt">Ready to watch? Enter your email to create or restart your membership.</p>
+                <form class="email-form" novalidate>
+                    <div class="input-group">
+                        <input type="email" class="email" placeholder="Email address" aria-label="Email address" required>
+                    </div>
+                    <button type="submit" class="cta-btn">
+                        Get Started
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+                            <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+                <p class="form-feedback" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-call">Questions? Call <a href="tel:000-800-919-1743">000-800-919-1743</a></p>
+        <ul class="footer-links">
+            <li><a href="#faq-heading">FAQ</a></li>
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Media Centre</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Ways to Watch</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Corporate Information</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <p class="footer-region">Netflix India</p>
+    </footer>
+
+    <div class="modal-backdrop" id="signInModal" hidden>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+            <h2 id="modalTitle">Sign In</h2>
+            <form class="modal-form" id="modalSignInForm" novalidate>
+                <input type="email" placeholder="Email or mobile number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="modal-submit">Sign In</button>
+                <p class="modal-note" id="modalNote" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
